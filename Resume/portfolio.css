@@ -766,7 +766,19 @@ footer {
     max-width: 100%;
   }
 }
-@media (max-width: 22rem) {
+@media (max-width: 27rem) {
+  .top .bar {
+    width: calc(100% - 1.1rem);
+  }
+  .top nav {
+    gap: 0;
+  }
+  .top nav a {
+    padding-inline: 0.2rem;
+  }
+  .top nav a:last-child {
+    padding-inline: 0.4rem;
+  }
   .bar > .brand {
     display: none;
   }
