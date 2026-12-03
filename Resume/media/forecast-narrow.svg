@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="288" viewBox="0 0 340 288" role="img" aria-labelledby="title desc">
+<title id="title">A revised forecast reaches three planning teams</title>
+<desc id="desc">Three illustrated sheets carry the same forecast revision mark. Each is paired with a question about customer commitments, changes in demand or regional allocation.</desc>
+<rect width="340" height="288" fill="#e9e9ef"/>
+<defs>
+<g id="leaf">
+    <path d="M3 52 Q55 25 101 4 Q178 13 262 20 L248 39 Q213 53 166 79 Q90 63 3 52Z" fill="#e2e3ec" stroke="#303d7a" stroke-width="1.35"/>
+    <path d="M4 48 Q55 24 102 0 Q174 10 259 15 Q243 21 238 32 Q202 47 165 73 Q88 58 4 48Z" fill="#f2f1f5" stroke="#303d7a" stroke-width="1.55"/>
+    <path d="M259 15 Q252 28 238 32 Q241 23 242 18 Q251 17 259 15Z" fill="#c4c6dc" stroke="#303d7a" stroke-width="1.05"/>
+    <g fill="none" stroke="#546198" stroke-linecap="round">
+      <path d="M13 48 Q62 23 101 5 M16 49 Q65 24 104 5" stroke-width=".66"/>
+      <path d="M14 52 Q84 61 163 75 M22 54 Q85 62 161 76 M174 73 Q191 63 209 54 M224 46l16-7" stroke-width=".72"/>
+      <path d="M243 28l8-6m-6 6l5-4" stroke-width=".65"/>
+      <path d="M96 18 Q129 23 153 25 M87 23 Q102 26 120 28 M78 28l12 2" stroke-width="1.15"/>
+    </g>
+    <ellipse cx="153" cy="40" rx="9.5" ry="4.7" fill="#e7e7ef" stroke="#202f75" stroke-width="1.5"/>
+    <ellipse cx="153" cy="40" rx="4.8" ry="2.35" fill="#243578"/>
+  </g>
+</defs>
+  <!-- Registration line aligns the same revision on all three sheets. -->
+  <path d="M65.6 90.3V229.3" fill="none" stroke="#566392" stroke-width="1.15" stroke-dasharray="2.5 3"/>
+<use href="#leaf" transform="translate(7 214) scale(0.383)"/>
+<use href="#leaf" transform="translate(7 144) scale(0.383)"/>
+<use href="#leaf" transform="translate(7 75) scale(0.383)"/>
+<ellipse cx="20" cy="31" rx="8" ry="4" fill="none" stroke="#293977" stroke-width="1.4"/>
+<ellipse cx="20" cy="31" rx="3.7" ry="1.8" fill="#293977"/>
+<text x="38" y="37" font-family="Arial, sans-serif" font-size="17" fill="#283362">Revised sales forecast</text>
+<path d="M69.4 90.3 H111" stroke="#525d93" stroke-width="0.95" fill="none"/>
+<text x="121" y="95.3" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#202b64">Sales</text>
+<text x="121" y="116.3" font-family="Georgia, serif" font-size="18.5" fill="#272c44"><tspan>What can we promise</tspan><tspan x="121" dy="20">a customer?</tspan></text>
+<path d="M69.4 159.3 H111" stroke="#525d93" stroke-width="0.95" fill="none"/>
+<text x="121" y="164.3" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#202b64">Demand planning</text>
+<text x="121" y="185.3" font-family="Georgia, serif" font-size="18.5" fill="#272c44"><tspan>Where has demand</tspan><tspan x="121" dy="20">shifted?</tspan></text>
+<path d="M69.4 229.3 H111" stroke="#525d93" stroke-width="0.95" fill="none"/>
+<text x="121" y="234.3" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#202b64">Supply planning</text>
+<text x="121" y="255.3" font-family="Georgia, serif" font-size="18.5" fill="#272c44"><tspan>Which regions can</tspan><tspan x="121" dy="20">we supply?</tspan></text>
+</svg>
