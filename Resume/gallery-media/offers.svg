@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Offers across regions</title><desc id="desc">A gridded globe accompanies two illustrated offer sheets with different markings. It represents segmentation and global adoption without identifying locations or actual offers.</desc>
+<rect width="640" height="320" fill="#c89448"/>
+<circle cx="202" cy="162" r="134" fill="#866039" stroke="none" stroke-width="1"/>
+<circle cx="187" cy="151" r="134" fill="#faedc8" stroke="#523f2b" stroke-width="2.5"/>
+<defs><clipPath id="globe"><circle cx="187" cy="151" r="131"/></clipPath></defs>
+<g clip-path="url(#globe)" transform="rotate(-21 187 151)">
+<ellipse cx="187" cy="151" rx="29" ry="134" fill="none" stroke="#523f2b" stroke-width="2.0"/>
+<ellipse cx="187" cy="151" rx="60" ry="134" fill="none" stroke="#523f2b" stroke-width="2.0"/>
+<ellipse cx="187" cy="151" rx="92" ry="134" fill="none" stroke="#523f2b" stroke-width="2.0"/>
+<ellipse cx="187" cy="151" rx="119" ry="134" fill="none" stroke="#523f2b" stroke-width="2.0"/>
+<ellipse cx="187" cy="151" rx="134" ry="134" fill="none" stroke="#523f2b" stroke-width="2.0"/>
+<path d="M42 51 Q187 15.00 330 51" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 83 Q187 58.52 330 83" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 118 Q187 106.12 330 118" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 151 Q187 151.00 330 151" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 185 Q187 197.24 330 185" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 220 Q187 244.84 330 220" fill="none" stroke="#523f2b" stroke-width="1.9" />
+<path d="M42 251 Q187 287.00 330 251" fill="none" stroke="#523f2b" stroke-width="1.9" />
+</g>
+<g transform="translate(347 32) rotate(11)"><path d="M0 0H153V45Q138 50 153 59V131H0Z" fill="#e7bc75" stroke="#523f2b" stroke-width="2.3" /><g stroke="#523f2b" fill="none"><path d="M18.00 23.00L112.00 23.00" fill="none" stroke="#523f2b" stroke-width="1.3" /><path d="M18.00 30.00L95.00 30.00" fill="none" stroke="#523f2b" stroke-width="0.8" /><path d="M18 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /><path d="M27 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /><path d="M36 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /><path d="M45 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /><path d="M54 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /><path d="M63 106l42-52" fill="none" stroke="#523f2b" stroke-width="3.1" /></g></g>
+<g transform="translate(401 124) rotate(8)"><path d="M0 0H166V64Q151 68 166 79V128H0Z" fill="#f6e5bd" stroke="#523f2b" stroke-width="2.3" /><g stroke="#523f2b" fill="none"><path d="M18.00 23.00L112.00 23.00" fill="none" stroke="#523f2b" stroke-width="1.3" /><path d="M18.00 30.00L95.00 30.00" fill="none" stroke="#523f2b" stroke-width="0.8" /><path d="M18 57h76l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /><path d="M18 65h71l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /><path d="M18 73h66l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /><path d="M18 81h61l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /><path d="M18 89h56l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /><path d="M18 97h51l20-14" fill="none" stroke="#523f2b" stroke-width="2.4" /></g></g>
+<path d="M280 199c46 19 74 14 106-4m-7-5 11 2-7 10" fill="none" stroke="#523f2b" stroke-width="2.4" />
+</svg>

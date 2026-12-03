@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Reviewing an AI-assisted draft</title><desc id="desc">Earlier paper drafts sit behind a marked working copy. A pencil marks a review decision, illustrating the human checkpoint.</desc>
+<rect width="640" height="320" fill="#3c5668"/>
+<path d="M94 67L397 28l69 229-312 57z" fill="#8c9a9a" stroke="#1b303a" stroke-width="2" />
+<path d="M105 62L405 31l63 213-312 53z" fill="#d0cbb9" stroke="#1b303a" stroke-width="2" />
+<path d="M118 52L412 27l55 207-306 47z" fill="#f6e8c8" stroke="#1b303a" stroke-width="2" />
+<path d="M144 77l136-13" fill="none" stroke="#1b303a" stroke-width="4" />
+<path d="M147 90l249-23" fill="none" stroke="#1b303a" stroke-width="1.3" />
+<path d="M153 110l147 -15" fill="none" stroke="#1b303a" stroke-width="1.45" />
+<path d="M156 123l140 -14" fill="none" stroke="#1b303a" stroke-width="1.45" />
+<path d="M159 136l133 -13" fill="none" stroke="#1b303a" stroke-width="1.45" />
+<path d="M162 149l126 -12" fill="none" stroke="#1b303a" stroke-width="1.45" />
+<path d="M168 180l70-8m14-1 55-6m-136 29 103-12m-100 25 49-6" fill="none" stroke="#1b303a" stroke-width="1.5" />
+<path d="M231 147q31-9 62-10m-58 15q24-8 53-9" fill="none" stroke="#c36a48" stroke-width="2" />
+<path d="M311 160q8 2 14 14 11-30 30-43" fill="none" stroke="#1b303a" stroke-width="3.1" stroke-linecap="round"/>
+<g transform="translate(338 157) rotate(-28)">
+<path d="M0 0l38-14 224 0v26L38 12Z" fill="#ed9166" stroke="#1b303a" stroke-width="2.1" />
+<path d="M38-14l6 7-6 8 6 6-6 5L0 0Z" fill="#dec59f" stroke="#1b303a" stroke-width="1.3" />
+<path d="M0 0l13-5 3 6-4 4Z" fill="#1b303a" stroke="none" stroke-width="1" />
+<path d="M44-7h194m-200 8h200" fill="none" stroke="#1b303a" stroke-width="1.45" />
+<path d="M238-14h21v26h-21Z" fill="#f6e8c8" stroke="#1b303a" stroke-width="1.6" />
+<path d="M240.00 -13.00L240.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M243.00 -13.00L243.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M246.00 -13.00L246.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M249.00 -13.00L249.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M252.00 -13.00L252.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M255.00 -13.00L255.00 11.00" fill="none" stroke="#1b303a" stroke-width="0.9" />
+<path d="M259-14h13q9 0 9 9v8q0 9-9 9h-13Z" fill="#da785c" stroke="#1b303a" stroke-width="1.6" />
+</g>
+</svg>
